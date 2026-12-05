@@ -1,4 +1,4 @@
-local SiltUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/vangeldrako/gay/refs/heads/test/SiltUI.lua"))()
+local SiltUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/vangeldrako/gay/refs/heads/main/SiltUI.lua"))()
 
 local Window = SiltUI:CreateWindow({
     Title     = "Example Hub",

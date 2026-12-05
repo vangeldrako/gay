@@ -28,6 +28,10 @@ local Window = SiltUI:CreateWindow({
 
 `ToggleKey` is optional. Sets the keyboard shortcut to show/hide the window. Defaults to `RightShift`. Accepts any `Enum.KeyCode` or `Enum.UserInputType`. Can also be changed after creation with `Window:SetToggleKey(key)`.
 
+The window fits the device's safe area and resizes when the screen rotates. Drag the title bar to move it; the minus button collapses it to the title bar. The floating open button stays inside the screen and distinguishes taps from drags.
+
+Touch controls use custom hit tests when a finger first touches the screen. Moving an existing finger onto another control does not activate it. Sliders accept horizontal drags and deliberate taps; vertical swipes keep scrolling the menu. Touch targets and spacing are larger on touch devices, including devices with an attached keyboard.
+
 ## Sections
 
 Sections show up in the left sidebar. Each section holds tabs.
@@ -224,7 +228,7 @@ Only elements with a `Flag` are included in saves. Configs are stored as JSON fi
 Window:Destroy()
 ```
 
-Animates the window out and removes it.
+Animates the window out and removes it, its floating button, popups, and input handlers.
 
 ## Icons
 
